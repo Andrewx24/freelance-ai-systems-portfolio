@@ -10,12 +10,16 @@ Client-ready examples and case studies that show the business value of reliable 
 
 ## Contents
 
-- `case_studies/` — Short before/after stories
-- `demos/` — Runnable examples of agent workflows
+- `case_studies/` — Short before/after stories (see document_review.md)
+- `demos/` — Runnable examples of agent workflows (see simple_handoff.py)
 
 ## Quick start
 
-See individual folders for run instructions. Starter structure is ready for case studies and demos.
+```bash
+python demos/simple_handoff.py
+```
+
+See `case_studies/` for client-facing write-ups.
 
 ## Audience
 
