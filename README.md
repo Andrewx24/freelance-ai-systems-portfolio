@@ -10,8 +10,9 @@ Client-ready examples and case studies that show the business value of reliable 
 
 ## Contents
 
-- `case_studies/` — Short before/after stories (see document_review.md)
-- `demos/` — Runnable examples of agent workflows (see simple_handoff.py)
+- `case_studies/` — Before/after stories (`document_review.md`, `reliability_retrofit.md`)
+- `demos/` — Runnable examples (`simple_handoff.py`)
+- `ENGAGEMENT_EXAMPLES.md` — Sample scopes and timelines
 
 ## Quick start
 
@@ -19,7 +20,7 @@ Client-ready examples and case studies that show the business value of reliable 
 python demos/simple_handoff.py
 ```
 
-See `case_studies/` for client-facing write-ups.
+See `case_studies/` and `ENGAGEMENT_EXAMPLES.md` for client-facing materials.
 
 ## Audience
 
